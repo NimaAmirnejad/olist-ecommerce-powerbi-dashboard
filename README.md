@@ -1,4 +1,3 @@
-[olist_power_bi_dashboard_readme.md](https://github.com/user-attachments/files/35924440/olist_power_bi_dashboard_readme.md)
 # Olist E-Commerce Sales & Delivery Analytics Dashboard (Power BI)
 
 An end-to-end interactive Power BI dashboard analyzing over **96,000+ e-commerce orders** from the Brazilian Olist marketplace (2016–2018). This project explores sales performance, regional revenue distribution, top product categories, and the direct impact of logistics delays on customer satisfaction.
